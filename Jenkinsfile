@@ -3,7 +3,9 @@ pipeline {
 
   stages {
     stage ("Info") {
-      sh "echo dziala"
+      steps {
+        sh "echo dziala"
+      }
     }
   }
 }
